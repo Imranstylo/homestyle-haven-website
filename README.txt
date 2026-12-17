@@ -1,25 +1,24 @@
-HOMESTYLE HAVEN - GITHUB PAGES STARTER WEBSITE
+HOMESTYLE HAVEN — UPGRADED STATIC WEBSITE
 
 FILES
-- index.html: homepage
-- style.css: complete responsive design
-- script.js: mobile navigation and current year
-- about.html, contact.html, privacy-policy.html, terms.html
-- bedroom.html, living-room.html, kitchen.html, bathroom.html
+- index.html: homepage with four looping image carousels, featured links, latest guides and search
+- bedroom.html, living-room.html, kitchen.html, bathroom.html: category pages
+- 24 individual long-form article pages in the repository root
+- assets/style.css: responsive styling
+- assets/script.js: mobile navigation, search filtering and dynamic copyright year
+- about.html, contact.html, privacy-policy.html, terms.html, disclaimer.html
 
-PUBLISH ON GITHUB PAGES
-1. Sign in to GitHub.
-2. Create a NEW repository (do not use or overwrite an existing app repository).
-3. Upload all files from this folder to the repository root. Keep the file names and folder structure unchanged.
-4. Open repository Settings > Pages.
-5. Under Build and deployment, choose Deploy from a branch.
-6. Select branch main and folder /(root), then Save.
-7. Wait for GitHub Pages to publish. The website address will appear on the Pages settings screen.
+PUBLISH
+1. Keep the folder structure unchanged.
+2. Upload all files and folders inside this ZIP to the ROOT of your GitHub Pages repository.
+3. Confirm index.html is in the repository root.
+4. Open repository Settings > Pages and publish from main / root.
 
 IMPORTANT
-- Replace the email and phone placeholders in contact.html before public launch.
-- Review the Privacy Policy and Terms so they accurately describe the services you actually use.
-- This is a static website starter. The photos are loaded from Unsplash image URLs and therefore require an internet connection.
-- Check image licensing/terms and replace images if needed before commercial use.
-- The example articles are starter content. Expand and review content before applying for advertising approval.
-- A Contact Us page with visible details does not automatically create a working contact form. Visitors can contact you after you add your real email address.
+- The homepage carousels automatically loop; hover pauses them on desktop.
+- Images load from Unsplash and need an internet connection. Review image licensing/terms before commercial use.
+- The Contact page contains a placeholder. Add your public email before publishing.
+- Review Privacy Policy, Terms and Disclaimer so they accurately reflect services actually used.
+- No advertising scripts are installed. Reserved ad spaces can be added after the layout is approved.
+- Cost guidance is intentionally non-specific; obtain local quotes.
+- This is a static HTML website; search filters the articles currently displayed on the page.

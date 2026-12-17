@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imranstylo.github.io/homestyle-haven-website/sitemap.xml
