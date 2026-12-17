@@ -1,24 +1,29 @@
-HOMESTYLE HAVEN — UPGRADED STATIC WEBSITE
+HOMESTYLE HAVEN — WEBSITE + VISITOR REVIEWS & ARTICLE COMMENTS
 
-FILES
-- index.html: homepage with four looping image carousels, featured links, latest guides and search
-- bedroom.html, living-room.html, kitchen.html, bathroom.html: category pages
-- 24 individual long-form article pages in the repository root
-- assets/style.css: responsive styling
-- assets/script.js: mobile navigation, search filtering and dynamic copyright year
-- about.html, contact.html, privacy-policy.html, terms.html, disclaimer.html
+EXISTING WEBSITE
+- Homepage and four room category pages
+- 23 individual long-form article pages
+- About, Contact, Privacy Policy, Terms and Disclaimer pages
+- Existing CSS and JavaScript assets retained
+
+NEW FEATURES
+- Homepage Visitor Reviews with 1–5 star rating
+- Article Comments on 23 individual articles
+- Visitors can submit without creating an account
+- New submissions are pending and appear publicly only after approval
+
+IMPORTANT BACKEND SETUP
+This is a GitHub Pages static website. The new review/comment forms require a Supabase project to store submissions. Follow COMMENTS_SETUP_URDU.txt and run SUPABASE_SETUP.sql, then add your Supabase Project URL and anon/public key to assets/supabase-config.js before publishing.
+Never put a Supabase service_role or secret key in public website files.
 
 PUBLISH
-1. Keep the folder structure unchanged.
-2. Upload all files and folders inside this ZIP to the ROOT of your GitHub Pages repository.
-3. Confirm index.html is in the repository root.
-4. Open repository Settings > Pages and publish from main / root.
+1. Extract this ZIP.
+2. Complete the one-time Supabase setup described in COMMENTS_SETUP_URDU.txt.
+3. Upload all files and folders inside the extracted folder to the ROOT of your GitHub Pages repository, preserving folder paths.
+4. Commit the changes.
+5. Open the live site and test one review and one article comment.
 
-IMPORTANT
-- The homepage carousels automatically loop; hover pauses them on desktop.
-- Images load from Unsplash and need an internet connection. Review image licensing/terms before commercial use.
-- The Contact page contains a placeholder. Add your public email before publishing.
-- Review Privacy Policy, Terms and Disclaimer so they accurately reflect services actually used.
-- No advertising scripts are installed. Reserved ad spaces can be added after the layout is approved.
-- Cost guidance is intentionally non-specific; obtain local quotes.
-- This is a static HTML website; search filters the articles currently displayed on the page.
+MODERATION
+Open Supabase Dashboard > Table Editor. In visitor_reviews or article_comments, change status from pending to approved to publish an entry, or rejected to keep it hidden.
+
+The existing page design and legal pages are retained. Review the Privacy Policy to ensure it accurately explains the storage of visitor-submitted names and feedback.

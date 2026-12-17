@@ -1,0 +1,35 @@
+HomeStyle Haven — Visitor Reviews اور Article Comments
+
+اس ZIP میں کیا شامل ہے؟
+1) ہوم پیج پر Visitor Reviews: نام، 1 سے 5 اسٹار، اور تحریری ریویو۔
+2) 23 انفرادی آرٹیکلز کے نیچے Article Comments۔
+3) وزیٹر بغیر اکاؤنٹ بنائے کمنٹ/ریویو بھیج سکتا ہے۔
+4) ہر نیا اندراج پہلے Pending رہے گا۔ آپ Supabase میں منظور (approved) کریں گے تو ہی ویب سائٹ پر دکھائی دے گا۔
+5) موجودہ ڈیزائن، صفحات، تصاویر، assets/script.js اور قانونی صفحات کو برقرار رکھا گیا ہے۔
+
+اہم: صرف ZIP اپ لوڈ کرنے سے کمنٹس محفوظ نہیں ہوں گے۔ GitHub Pages جامد ہوسٹنگ ہے، اس لیے ایک مفت Supabase پروجیکٹ جوڑنا ضروری ہے۔
+
+ایک مرتبہ کی سیٹنگ:
+1) https://supabase.com پر اپنا اکاؤنٹ بنائیں اور New Project بنائیں۔
+2) Supabase Dashboard میں SQL Editor کھولیں۔
+3) اس ZIP میں موجود SUPABASE_SETUP.sql فائل کا پورا کوڈ SQL Editor میں پیسٹ کرکے Run کریں۔
+4) Supabase میں Project Settings > API کھولیں۔ وہاں Project URL اور anon/public key کاپی کریں۔
+5) اس ZIP کے assets/supabase-config.js میں:
+   HSH_SUPABASE_URL کی جگہ اپنا Project URL
+   HSH_SUPABASE_ANON_KEY کی جگہ اپنا anon/public key
+   پیسٹ کریں۔
+6) فائل محفوظ کریں۔ پھر ZIP کے تمام فولڈرز اور فائلیں GitHub Repository کے Root میں اپ لوڈ/Replace کرکے Commit کریں۔
+
+سیکیورٹی:
+- صرف anon/public key استعمال کریں۔ service_role یا secret key کبھی بھی HTML/JavaScript میں نہ ڈالیں۔
+- نئی Reviews اور Comments Pending رہیں گی۔
+- منظوری کے لیے Supabase Dashboard > Table Editor میں visitor_reviews یا article_comments ٹیبل کھولیں۔ متعلقہ قطار کا status pending سے approved کریں۔ مسترد کرنے کے لیے rejected کریں۔
+- صرف approved اندراجات عوامی ویب سائٹ پر نظر آئیں گے۔
+
+ٹیسٹ:
+- ویب سائٹ کے ہوم پیج پر Visitor Reviews میں ایک ٹیسٹ ریویو بھیجیں۔
+- Supabase Table Editor میں اس کا status approved کریں۔
+- ویب سائٹ ریفریش کریں؛ ریویو دکھائی دینا چاہیے۔
+- کسی آرٹیکل کے نیچے ٹیسٹ کمنٹ بھیج کر یہی عمل دہرائیں۔
+
+نوٹ: Supabase کے مفت پلان کی حدود اور دستیابی اس کے موجودہ پلان کے مطابق ہوں گی۔ ریویوز/کمنٹس کے لیے اپنی Privacy Policy میں یہ بھی واضح کریں کہ وزیٹر کا دیا ہوا نام اور متن محفوظ کیا جاتا ہے۔
